@@ -1,0 +1,247 @@
+/* adminfeedback.css */
+
+.feedback-container {
+  max-width: 1100px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+  font-family: -apple-system, BlinkMacOSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.feedback-container h2 {
+  font-size: 1.85rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 2rem 0;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #38b2ac;
+  letter-spacing: -0.01em;
+}
+
+.feedback-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06),
+              0 2px 8px rgba(0, 0, 0, 0.04);
+  margin-bottom: 1.5rem;
+  padding: 1.75rem 2rem;
+  border: 1px solid #e5e7eb;
+  transition: all 0.18s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.feedback-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.09),
+              0 4px 12px rgba(0, 0, 0, 0.06);
+  border-color: #d1d5db;
+}
+
+.feedback-card h3 {
+  font-size: 1.15rem;
+  color: #374151;
+  margin: 0 0 1.1rem 0;
+  font-weight: 600;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.feedback-card p {
+  margin: 0.75rem 0;
+  color: #4b5563;
+  line-height: 1.5;
+  font-size: 0.98rem;
+}
+
+.feedback-card p strong {
+  color: #1f2937;
+  font-weight: 600;
+  min-width: 140px;
+  display: inline-block;
+}
+
+.feedback-card hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 1.25rem 0;
+}
+
+/* Highlight important fields */
+.feedback-card p strong + span {
+  font-weight: 500;
+  color: #111827;
+}
+
+/* Rating stars styling */
+.feedback-card p strong:has(+ span:contains("/5")) {
+  color: #38b2ac;
+}
+
+.feedback-card .feedback-date {
+  margin-top: 1.5rem;
+  color: #6b7280;
+  font-size: 0.92rem;
+  font-style: italic;
+  text-align: right;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 1rem;
+}
+
+/* Empty state */
+.feedback-container p:only-child {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1.1rem;
+  padding: 4rem 1rem;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 1px dashed #d1d5db;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .feedback-container {
+    margin: 1.5rem 0.8rem;
+    padding: 0 1rem;
+  }
+
+  .feedback-card {
+    padding: 1.4rem 1.6rem;
+  }
+
+  .feedback-card p strong {
+    min-width: 120px;
+  }
+
+  .feedback-container h2 {
+    font-size: 1.65rem;
+  }
+}
+
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.stats-and-controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #f3f4f6;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.refresh-btn {
+  padding: 0.5rem 1rem;
+  background: #38b2ac;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 220px;
+  padding: 0.65rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.sort-select {
+  padding: 0.65rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: white;
+}
+
+.loading,
+.error-message,
+.empty-state {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+.error-message {
+  color: #dc2626;
+  background: #fee2e2;
+  border-radius: 8px;
+}
+
+.feedback-list {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.download-btn {
+  background: #10b981;
+  color: white;
+}
+
+.download-btn:hover {
+  background: #059669;
+}
+
+.good {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.bad {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Make date more visible */
+.feedback-date {
+  margin-top: 1.25rem;
+  color: #4b5563;
+  font-size: 0.9rem;
+  text-align: right;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  .feedback-card p strong {
+    display: block;
+    margin-bottom: 0.25rem;
+    min-width: auto;
+  }
+
+  .feedback-date {
+    text-align: left;
+  }
+}

@@ -1,0 +1,228 @@
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --border: #cbd5e1;
+  --input-bg: #ffffff;
+  --answer-bg: #f1f5f9;
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --card-bg: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border: #334155;
+  --input-bg: #0f172a;
+  --answer-bg: #0f172a;
+  --primary: #3b82f6;
+  --primary-dark: #1d4ed8;
+}
+
+/* =========================
+   PAGE CONTAINER
+========================= */
+.view-submissions-container {
+  padding: 40px;
+  background: var(--bg);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  transition: 0.3s ease;
+}
+
+.view-submissions-container h2 {
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* =========================
+   ANALYTICS
+========================= */
+.analytics-box {
+  margin-bottom: 20px;
+  font-size: 16px;
+  background: var(--card-bg);
+  padding: 14px 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  color: var(--text-primary);
+  transition: 0.3s ease;
+}
+
+/* =========================
+   FILTER SECTION
+========================= */
+.filter-section {
+  margin-bottom: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+
+.filter-section select,
+.filter-section input {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  outline: none;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.filter-section select:focus,
+.filter-section input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+}
+
+/* =========================
+   SUBMISSION CARD
+========================= */
+.submission-card {
+  background: var(--card-bg);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+  color: var(--text-primary);
+}
+
+.submission-card:hover {
+  transform: translateY(-4px);
+}
+
+.submission-card h3 {
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.submission-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.status-approved,
+.status-rejected,
+.status-pending {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-approved {
+  background: rgba(22,163,74,0.15);
+  color: #16a34a;
+}
+
+.status-rejected {
+  background: rgba(220,38,38,0.15);
+  color: #dc2626;
+}
+
+.status-pending {
+  background: rgba(245,158,11,0.15);
+  color: #f59e0b;
+}
+
+/* =========================
+   ANSWER BOX
+========================= */
+.answer-box {
+  background: var(--answer-bg);
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+.submission-card input[type="number"],
+.submission-card select,
+.submission-card textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  outline: none;
+  margin-top: 5px;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.submission-card textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.submission-card input:focus,
+.submission-card textarea:focus,
+.submission-card select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.2);
+}
+
+/* =========================
+   SAVE BUTTON
+========================= */
+.save-btn {
+  margin-top: 12px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.save-btn:hover {
+  background: var(--primary-dark);
+  transform: scale(1.04);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 768px) {
+
+  .view-submissions-container {
+    padding: 20px;
+  }
+
+  .filter-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .submission-card {
+    padding: 18px;
+  }
+
+  .save-btn {
+    width: 100%;
+  }
+}

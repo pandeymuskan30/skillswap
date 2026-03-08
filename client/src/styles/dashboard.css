@@ -1,0 +1,250 @@
+/* dashboard.css */
+
+/* ======================== */
+/*   CSS Variables          */
+/* ======================== */
+:root {
+  --bg-primary: #f8f9fa;
+  --bg-secondary: #ffffff;
+  --text-primary: #2d3748;
+  --text-secondary: #4a5568;
+  --border: #e2e8f0;
+  --accent: #6366f1;           /* indigo-500 */
+  --accent-hover: #4f46e5;
+  --success: #10b981;
+  --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --verified-bg: #d1fae5;
+  --verified-text: #065f46;
+}
+
+/* Dark theme */
+body.dark {
+  --bg-primary: #111827;
+  --bg-secondary: #1f2937;
+  --text-primary: #f3f4f6;
+  --text-secondary: #d1d5db;
+  --border: #374151;
+  --accent: #818cf8;
+  --accent-hover: #6366f1;
+  --success: #34d399;
+  --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+  --verified-bg: #064e3b;
+  --verified-text: #6ee7b7;
+}
+
+/* ======================== */
+/*   General Layout         */
+/* ======================== */
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: background 0.4s, color 0.4s;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+h4 {
+  margin: 0.5rem 0;
+  font-size: 1.15rem;
+}
+
+/* ======================== */
+/*   Theme Toggle           */
+/* ======================== */
+.theme-toggle-wrapper {
+  position: fixed;
+  top: 1.2rem;
+  right: 1.5rem;
+  z-index: 100;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--bg-secondary);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--accent);
+  color: white;
+}
+
+.theme-toggle span {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* ======================== */
+/*   Search                 */
+/* ======================== */
+.search-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0 2rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* ======================== */
+/*   Grid & Cards           */
+/* ======================== */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.dashboard-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25);
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* ======================== */
+/*   Provided Skills List   */
+/* ======================== */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+.verified-badge {
+  background: var(--verified-bg);
+  color: var(--verified-text);
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+/* ======================== */
+/*   Available Skills Grid  */
+/* ======================== */
+.available-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.skill-box {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem;
+  transition: all 0.25s ease;
+}
+
+.skill-box:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px -8px rgba(99, 102, 241, 0.2);
+}
+
+.skill-box p {
+  color: var(--text-secondary);
+  margin: 0.4rem 0 1rem;
+  font-size: 0.95rem;
+}
+
+.skill-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.request-btn,
+.chat-btn {
+  flex: 1;
+  padding: 0.65rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.request-btn {
+  background: var(--accent);
+  color: white;
+}
+
+.request-btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.chat-btn {
+  background: #6b7280;
+  color: white;
+}
+
+.chat-btn:hover {
+  background: #4b5563;
+  transform: translateY(-1px);
+}
+
+/* ======================== */
+/*   Responsive             */
+/* ======================== */
+@media (min-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 2fr;
+  }
+}

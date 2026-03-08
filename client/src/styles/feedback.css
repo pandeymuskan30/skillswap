@@ -1,0 +1,177 @@
+/* src/styles/feedback.css */
+
+/* Main container */
+.feedback-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Card wrapper */
+.feedback-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 2.5rem 2rem;
+  border-top: 5px solid #4CAF50;
+}
+
+/* Headings */
+.feedback-card h2 {
+  text-align: center;
+  margin: 0 0 2rem 0;
+  font-size: 1.9rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.feedback-card h2 span {
+  color: #4CAF50;
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 1.8rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  color: #334155;
+  font-size: 1.05rem;
+}
+
+.form-group label::after {
+  content: "*";
+  color: #ef4444;
+  margin-left: 4px;
+  font-size: 1.1rem;
+}
+
+/* For optional fields — remove the * */
+.form-group label[for="mostValuable"]::after,
+.form-group label[for="suggestions"]::after {
+  content: "";
+}
+
+/* Selects */
+select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f8fafc;
+  color: #1e293b;
+  transition: border-color 0.2s ease;
+}
+
+select:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.15);
+}
+
+/* Star rating */
+.star-rating {
+  display: flex;
+  gap: 0.4rem;
+  font-size: 2.2rem;
+  cursor: pointer;
+}
+
+.star {
+  color: #e2e8f0;
+  transition: color 0.15s ease;
+}
+
+.star.filled {
+  color: #f59e0b;
+}
+
+/* Textareas */
+textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  min-height: 90px;
+  resize: vertical;
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.12);
+}
+
+/* Placeholder */
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* Submit button */
+.submit-btn {
+  width: 100%;
+  padding: 0.95rem;
+  background: #4e3bfc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 1.5rem;
+}
+
+.submit-btn:hover {
+  background: #4224ee;
+  transform: translateY(-1px);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+/* Thank you state */
+.feedback-card.thank-you {
+  text-align: center;
+  padding: 3.5rem 2rem;
+}
+
+.feedback-card.thank-you h2 {
+  margin-bottom: 1.2rem;
+  font-size: 2.2rem;
+}
+
+.feedback-card.thank-you p {
+  font-size: 1.15rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .feedback-card {
+    padding: 2rem 1.5rem;
+    margin: 1rem;
+  }
+
+  .feedback-card h2 {
+    font-size: 1.7rem;
+  }
+
+  .star-rating {
+    font-size: 2rem;
+  }
+
+  .submit-btn {
+    font-size: 1.05rem;
+  }
+}

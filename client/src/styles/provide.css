@@ -1,0 +1,155 @@
+/* ===== Container ===== */
+.provide-container {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.provide-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* ===== Select Dropdown ===== */
+.provide-container select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.provide-container select:focus {
+  border-color: #4f46e5;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* ===== Buttons ===== */
+.provide-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.provide-container button:hover {
+  background: #4338ca;
+}
+
+/* ===== Quiz Box ===== */
+.quiz-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+.quiz-box h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* ===== Options ===== */
+.quiz-box label {
+  display: block;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.quiz-box label:hover {
+  background: #f3f4f6;
+}
+
+.quiz-box input[type="radio"] {
+  margin-right: 8px;
+}
+
+/* ===== Result Box ===== */
+.result-box {
+  margin-top: 20px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  background: #f9fafb;
+}
+
+.result-box h3 {
+  margin-bottom: 10px;
+}
+
+.pass {
+  color: #16a34a;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.fail {
+  color: #dc2626;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* ===========================
+   📱 Mobile Responsive
+=========================== */
+
+@media (max-width: 768px) {
+  .provide-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .quiz-box {
+    padding: 15px;
+  }
+
+  .provide-container h2 {
+    font-size: 20px;
+  }
+
+  .provide-container button {
+    font-size: 14px;
+  }
+
+  .quiz-box h4 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .provide-container {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .provide-container select,
+  .provide-container button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .quiz-box {
+    padding: 12px;
+  }
+}

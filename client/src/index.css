@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+}
+
+/* Navbar */
+.navbar {
+  background: #4f46e5;
+  padding: 12px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Center layout */
+.container {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  width: 100%;
+  max-width: 360px;
+  border-radius: 8px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
