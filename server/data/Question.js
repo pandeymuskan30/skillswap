@@ -11,6 +11,26 @@ const questionBank = {
       incorrect_answers: ["Google", "Microsoft", "Amazon"]
     },
     // ... your existing ones + the ones I added earlier ...
+
+    {
+  question: "Which hook is used for side effects?",
+  correct_answer: "useEffect",
+  incorrect_answers: ["useState", "useRef", "useMemo"]
+},
+{
+  question: "What is JSX?",
+  correct_answer: "JavaScript XML",
+  incorrect_answers: ["Java Syntax Extension", "JSON XML", "Java Extended Syntax"]
+},
+{
+    question: "What is a React component?",
+    correct_answer: "Reusable piece of UI",
+    incorrect_answers: [
+      "A database table",
+      "A CSS file",
+      "A server function"
+    ]
+  },
   ],
 
   java: [
